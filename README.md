@@ -1,0 +1,44 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.jpg">
+  <img src="banner-light.jpg" alt="Tom Hundley. 26 years in software. Now building it with teams of AI agents. A red deer stands in morning mist." width="100%">
+</picture>
+
+I’m a software engineer and technology leader in Alpharetta, Georgia. I founded Elegant Software Solutions in 2007 and grew it to 15 people. I led software development for MDSi through my company from 2015 through 2026. I’ve accepted a full-time role leading that same team as MDSi’s Vice President of Application Development, starting January 1, 2027.
+
+I design the systems and decide what could go wrong. I direct AI agents to write the code and run the tests. For client work, I also test the software myself before and after deployment.
+
+### Acuity v4, the platform my team built for MDSi
+
+| 48 | 78+ | 9 | 1,200+ |
+|:--:|:--:|:--:|:--:|
+| web applications | API services | integration services | HTTP functions |
+
+It connects customers, warehouses, carriers and logistics partners on Azure. I led it from architecture through production support and built about half of its APIs.
+
+I’ve also worked on software for NAPA, Coca-Cola, Georgia-Pacific, AT&T and Church’s Texas Chicken. I built the service the Georgia Lottery used to check for unpaid state taxes.
+
+### Open source for animals
+
+I’ve proposed changes to 10 projects. Maintainers have merged three so far.
+
+| Project | What it does | What changed |
+|:--|:--|:--|
+| **[OrcaHello](https://github.com/orcasound/orcahello/pull/723)** | Helps volunteers check underwater recordings for orca calls | Updated the volunteers’ review portal and its tests to .NET 10 |
+| **[Wildbook](https://github.com/WildMeOrg/Wildbook/pull/1928)** | Helps researchers recognize the same animal in different photos | Wildbook stops the match and explains why if the main photo lacks a required ID |
+| **[MegaDetector](https://github.com/agentmorris/MegaDetector/pull/294)** | Finds animals in camera trap photos | Reports keep each group’s photo count and show a gallery link only when previews exist. The maintainer [merged my fix with minor changes](https://github.com/agentmorris/MegaDetector/pull/295) |
+
+Seven pull requests are still open for [animal shelters](https://github.com/sheltermanager/asm3/pull/2275), [veterinary clinics](https://github.com/evangauer/openvpm/pull/597), [injured wildlife](https://github.com/wildcaresolutions/rescue-bot/pull/425), [bird recordings](https://github.com/tphakala/birdnet-go-remote-mic/pull/315), [wolf howls](https://github.com/CamposRF/HOWLish/pull/3), [whales and dolphins](https://github.com/PAMGuard/PAMGuard/pull/385), and [people and wildlife sharing the same land](https://github.com/UtrechtUniversity/wildlifenl/pull/205).
+
+**[See the problem, the tests and what happened next for each one](https://www.thomashundley.com/open-source)**
+
+### What I work with
+
+**Languages and platforms** C#, .NET, Azure, TypeScript, React, Next.js, SQL Server, Python<br>
+**AI agents** Claude, Codex, Gemini, Grok<br>
+**Azure and infrastructure** Functions, Service Bus, API Management, Cosmos DB, Entra ID, private networking, Terraform
+
+### And for fun
+
+I built **[Chalkpath](https://github.com/tomhundley/chalkpath)**, a Mac whiteboard that you and your AI draw on together. I also [make games you can play in your browser](https://www.thomashundley.com/games) and [write songs](https://www.thomashundley.com/music).
+
+**[Website](https://www.thomashundley.com)** · **[Résumé](https://www.thomashundley.com/resume)** · **[Say hello](https://www.thomashundley.com/contact)**
