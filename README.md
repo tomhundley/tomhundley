@@ -5,7 +5,7 @@
 
 I’m a software engineer and technology leader in Alpharetta, Georgia. I founded Elegant Software Solutions in 2007 and grew it to 15 people. I led software development for MDSi through my company from 2015 through 2026. I’ve accepted a full-time role leading that same team as MDSi’s Vice President of Application Development, starting January 1, 2027.
 
-I design the systems and decide what could go wrong. I direct AI agents to write the code and run the tests. For client work, I also test the software myself before and after deployment.
+I design the systems and choose which failure cases to test. I direct AI agents to write the code and run the tests. For client work, I also test the software myself before and after deployment.
 
 ### Acuity v4, the platform my team built for MDSi
 
