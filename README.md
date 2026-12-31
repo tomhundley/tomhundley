@@ -19,20 +19,26 @@ I’ve also worked on software for NAPA, Coca-Cola, Georgia-Pacific, AT&T and Ch
 
 ### Open source for animals
 
-I’ve proposed changes to 10 projects, and seven changes have been merged so far.
+I direct AI agents to find and fix problems in projects that help animals. These changes have been merged.
 
 | Project | What it does | What changed |
 |:--|:--|:--|
-| **[WildlifeNL](https://github.com/UtrechtUniversity/wildlifenl/pull/205)** | Helps researchers study how people and wildlife share space in the Netherlands | A heatmap of one study area fetches only the location readings around that area, not every reading from the period |
-| **[OrcaHello](https://github.com/orcasound/orcahello/pull/723)** | Helps volunteers check underwater recordings for orca calls | Updated the volunteers’ review portal and its tests to .NET 10 |
+| **[OrcaHello](https://github.com/orcasound/orcahello/pull/723)** | Helps volunteers check underwater recordings for orca calls | Updated the volunteers’ review portal and its tests to .NET 10. [Back closes a recording and keeps the list in place](https://github.com/orcasound/orcahello/pull/724), and [marks for possible calls line up on short recordings](https://github.com/orcasound/orcahello/pull/725) |
+| **[WildlifeNL](https://github.com/UtrechtUniversity/wildlifenl/pull/205)** | Helps researchers study how people and wildlife share space in the Netherlands | A heatmap of one study area fetches only the location readings around that area, not every reading from the period. A visitor gets a message about a nearby animal only when [both location readings are recent](https://github.com/UtrechtUniversity/wildlifenl/pull/206) |
 | **[Wildbook](https://github.com/WildMeOrg/Wildbook/pull/1928)** | Helps researchers recognize the same animal in different photos | Wildbook stops the match and explains why if the main photo lacks a required ID. Its main code also has a new [search for sightings that still need a place code](https://github.com/WildMeOrg/Wildbook/pull/1930) |
 | **[MegaDetector](https://github.com/agentmorris/MegaDetector/pull/294)** | Finds animals in camera trap photos | Reports keep each group’s photo count and show a gallery link only when previews exist. The maintainer [merged my fix with minor changes](https://github.com/agentmorris/MegaDetector/pull/295) |
 | **[rescue-bot](https://github.com/wildcaresolutions/rescue-bot/pull/425)** | Helps people who find an injured wild animal after a rescue center closes | New contributors can follow one guide to run the unit tests without a cloud account |
-| **[OpenVPM](https://github.com/evangauer/openvpm/pull/597)** | Runs appointments, records and bills for veterinary clinics | Adds local date and number formats for Venezuela, Colombia and Argentina, ready for when clinics there can choose their country |
+| **[OpenVPM](https://github.com/evangauer/openvpm/pull/597)** | Runs appointments, records and bills for veterinary clinics | Adds local date and number formats for Venezuela, Colombia and Argentina, ready for when clinics there can choose their country. [Charts and visits start with the clinic’s own weight and temperature units](https://github.com/evangauer/openvpm/pull/604), and there’s a [draft Spanish glossary](https://github.com/evangauer/openvpm/pull/611) for the new patient form |
 
-I also have open pull requests for [orca call review](https://github.com/orcasound/orcahello/pull/724), [orca recording timelines](https://github.com/orcasound/orcahello/pull/725), [orca audio code that researchers can reuse](https://github.com/orcasound/orcahello/pull/726), [duplicate location IDs in wildlife records](https://github.com/WildMeOrg/Wildbook/pull/1929), [test conversations for a wildlife rescue chatbot](https://github.com/wildcaresolutions/rescue-bot/pull/434), [weight and temperature units in veterinary clinics](https://github.com/evangauer/openvpm/pull/604), [a draft Spanish glossary for registering animal patients](https://github.com/evangauer/openvpm/pull/611), [animal shelter adoption forms](https://github.com/sheltermanager/asm3/pull/2275), [shelter software upgrades](https://github.com/sheltermanager/asm3/pull/2276), [bird recordings](https://github.com/tphakala/birdnet-go-remote-mic/pull/315), [whales and dolphins](https://github.com/PAMGuard/PAMGuard/pull/385), [underwater recordings with mixed sample rates](https://github.com/PAMGuard/PAMGuard/pull/386), [finding the next record in underwater sound files](https://github.com/PAMGuard/PAMGuard/pull/387), and [messages about nearby animals](https://github.com/UtrechtUniversity/wildlifenl/pull/206).
+More changes are waiting for review.
 
 **[See the problem, the tests and what happened next for each one](https://www.thomashundley.com/open-source)**
+
+### Learning robotics
+
+I’m a beginner. I direct AI agents to work on [GTSAM](https://github.com/borglab/gtsam), Georgia Tech’s open-source C++ library that helps robots work out where they are. On December 31, 2026, I opened my [first C++ pull request](https://github.com/borglab/gtsam/pull/3128) there. A contributor also fixed a separate bug I reported and [credited me for finding it](https://github.com/borglab/gtsam/commit/c4d26cf97b00837c5c1316fef1e49cb1999b0929).
+
+**[Follow along](https://www.thomashundley.com/robotics)**
 
 ### What I work with
 
